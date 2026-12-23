@@ -3,7 +3,6 @@ class Node:
         self.value = value
         self.next = None
 
-
 class LinkedList:
     def __init__(self, value):
         new_node = Node(value)
@@ -40,7 +39,7 @@ class LinkedList:
         
         while first and first.next:
             second = first.next
-            
+    
             previous.next = second
             first.next = second.next
             second.next = first
@@ -50,12 +49,6 @@ class LinkedList:
         
         self.head = dummy_node.next
         
-        
-               
-        
-
-
-
 # 1 -> 2 -> 3 -> 4   (even number of nodes)
 my_linked_list = LinkedList(1)
 for value in [2, 3, 4]:
